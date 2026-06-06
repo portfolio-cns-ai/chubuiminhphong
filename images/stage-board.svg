@@ -1,0 +1,24 @@
+<svg width="640" height="460" viewBox="0 0 640 460" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Event production board</title>
+  <desc id="desc">A stage production board illustration with lights, timeline blocks, ticket marks and sound waves.</desc>
+  <rect width="640" height="460" rx="18" fill="#0F172A"/>
+  <rect x="48" y="46" width="544" height="368" rx="16" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <path d="M84 92H556" stroke="#7C3AED" stroke-width="4" stroke-linecap="round"/>
+  <rect x="88" y="124" width="160" height="86" rx="10" fill="#172033" stroke="#334155" stroke-width="2"/>
+  <rect x="280" y="124" width="272" height="86" rx="10" fill="#172033" stroke="#334155" stroke-width="2"/>
+  <rect x="108" y="148" width="96" height="12" rx="4" fill="#F59E0B"/>
+  <rect x="108" y="174" width="116" height="10" rx="4" fill="#475569"/>
+  <rect x="306" y="148" width="132" height="12" rx="4" fill="#06B6D4"/>
+  <rect x="306" y="176" width="204" height="10" rx="4" fill="#475569"/>
+  <rect x="88" y="246" width="464" height="92" rx="10" fill="#172033" stroke="#334155" stroke-width="2"/>
+  <path d="M116 294H146L160 264L178 324L204 248L226 294H254" stroke="#EC4899" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="338" cy="292" r="22" fill="#7C3AED"/>
+  <circle cx="414" cy="292" r="22" fill="#06B6D4"/>
+  <circle cx="490" cy="292" r="22" fill="#F59E0B"/>
+  <path d="M338 292H490" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
+  <path d="M132 382H508" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+  <path d="M164 382L118 414M476 382L522 414" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+  <path d="M118 78L86 32M522 78L554 32" stroke="#06B6D4" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="86" cy="32" r="14" fill="#F59E0B"/>
+  <circle cx="554" cy="32" r="14" fill="#EC4899"/>
+</svg>
