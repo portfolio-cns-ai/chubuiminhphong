@@ -150,9 +150,9 @@ button:focus-visible {
 
 .event-pass {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 370px;
+  grid-template-columns: minmax(0, 1fr) 360px;
   gap: 22px;
-  align-items: stretch;
+  align-items: start;
 }
 
 .pass-main,
@@ -168,8 +168,8 @@ button:focus-visible {
 .pass-main {
   min-width: 0;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 310px;
-  gap: 28px;
+  grid-template-columns: minmax(0, 0.9fr) minmax(300px, 0.58fr);
+  gap: 32px;
   padding: 28px;
   border-radius: var(--radius);
   overflow: hidden;
@@ -234,7 +234,7 @@ h3 {
 
 h1 {
   max-width: 780px;
-  font-size: 3.35rem;
+  font-size: 3.05rem;
   font-weight: 900;
   text-transform: uppercase;
 }
@@ -248,7 +248,7 @@ h1 {
 }
 
 .lead {
-  max-width: 790px;
+  max-width: 680px;
   margin-top: 20px;
   color: #334155;
 }
@@ -257,7 +257,7 @@ h1 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1px;
-  margin-top: 24px;
+  margin-top: 0;
   border: 1px solid var(--border);
   background: var(--border);
 }
@@ -280,6 +280,10 @@ h1 {
   margin: 0;
   color: var(--text);
   font-weight: 900;
+}
+
+.artist-panel .event-facts {
+  grid-template-columns: 1fr;
 }
 
 .event-tags,
@@ -309,7 +313,7 @@ h1 {
 .artist-panel {
   display: grid;
   align-content: start;
-  gap: 14px;
+  gap: 16px;
 }
 
 .avatar-frame {
@@ -347,6 +351,7 @@ h1 {
   min-width: 0;
   display: flex;
   flex-direction: column;
+  align-self: start;
   border-radius: var(--radius);
   overflow: hidden;
 }
@@ -398,8 +403,13 @@ h1 {
 }
 
 .stage-visual {
-  margin-top: auto;
-  padding: 22px;
+  padding: 18px 22px 22px;
+}
+
+.stage-visual img {
+  max-height: 190px;
+  width: 100%;
+  object-fit: contain;
 }
 
 .section {
